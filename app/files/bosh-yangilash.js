@@ -1,5 +1,5 @@
 /* =====================================================================================
-   bosh-yangilash.js — BOSH SAHIFADAGI "YANGILANISH" PANELI
+   bosh-yangilash.js — SOZLAMALAR ICHIDAGI "YANGILANISH" PANELI
    Dastur (html/css/js) va savollar versiyasini ko'rsatadi, ikkita tugma:
      ↻ Dasturni yangilash — GitHub'dagi app/ papkasidan (imzolangan) yangi kod → EXE uni vault ichiga
                             yozadi va sahifani o'zi qayta yuklaydi. Faqat EXE ichida ishlaydi.
@@ -8,9 +8,9 @@
    ===================================================================================== */
 (function () {
   'use strict';
-  const home = document.getElementById('homeView');
+  const settings = document.querySelector('#settingsView .settings-panel');
   const U = window.APP_UPDATER;
-  if (!home || !U || document.getElementById('homeUpdateStrip')) return;
+  if (!settings || !U || document.getElementById('homeUpdateStrip')) return;
   const isCyr = document.documentElement.dataset.script === 'cyrl';
   const L = (lat, cyr) => (isCyr ? cyr : lat);
   const host = !!U.isHost?.();
@@ -22,8 +22,9 @@
     <div class="hu-text"><b>${L('Yangilanishlar', 'Янгиланишлар')}</b><small class="hu-ver"></small><span class="hu-status" role="status"></span></div>
     <button type="button" class="hu-btn hu-app">${L('↻ Dasturni yangilash', '↻ Дастурни янгилаш')}</button>
     <button type="button" class="hu-btn hu-q">${L('↻ Savollarni yangilash', '↻ Саволларни янгилаш')}</button>`;
-  const hero = home.querySelector('.home-hero');
-  home.insertBefore(box, hero ? hero.nextSibling : home.firstChild);
+  // Sozlamalar: "Dastur versiyasi va yangilanish" kartasidan oldin (bo'lmasa — oxirida).
+  const anchor = settings.querySelector('.update-settings-card') || settings.querySelector('.option-back');
+  settings.insertBefore(box, anchor || null);
 
   const ver = box.querySelector('.hu-ver'), st = box.querySelector('.hu-status');
   const appBtn = box.querySelector('.hu-app'), qBtn = box.querySelector('.hu-q');

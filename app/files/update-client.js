@@ -535,6 +535,7 @@
     isHost: () => HOST,
     checkApp,
     hostInfo,
+    hostCall: (cmd, data) => (HOST ? hostCall(cmd, data) : Promise.resolve(null)),
     saveLocal,
     installZip,
     setStatusCallback: fn => { statusCallback = fn; },

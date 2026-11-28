@@ -1,6 +1,6 @@
 {
-  "Version": "2026.1128.1352",
-  "GeneratedAt": "2026-11-28T10:52:49.0193047Z",
+  "Version": "2026.1128.1530",
+  "GeneratedAt": "2026-11-28T12:30:37.4127503Z",
   "Files": [
     {
       "Path": "allquest-kiril.js",
@@ -24,8 +24,8 @@
     },
     {
       "Path": "bosh-yangilash.js",
-      "Sha256": "d205a67af33b468e8727942b4db7b6fac04957b2f426c7bdb373b1b00459f191",
-      "Size": 5112
+      "Sha256": "7971ae27c61a63894e81ea960906191969b833506d62b883f1c232d8b95f804c",
+      "Size": 5355
     },
     {
       "Path": "bundled-data-kiril.js",
@@ -63,14 +63,19 @@
       "Size": 4286
     },
     {
+      "Path": "imtihon.js",
+      "Sha256": "da24100a22efd8dc17e57f5930d705a707e1e2886a5a7831dcfd71044d824dc7",
+      "Size": 41598
+    },
+    {
       "Path": "index-kiril.html",
       "Sha256": "13ffe18721218a910fae3fff60960fa7f885b849175013250f1009fdfb1ba4fb",
       "Size": 389
     },
     {
       "Path": "index.html",
-      "Sha256": "faa7442b6cf058ff3dc874b43bd8feec4266c6e74365dbbb0b17474cacedbad9",
-      "Size": 15437
+      "Sha256": "ec0b119b44adf9b81cc4d64921656c05387d204ad19d365ac3bfbcf997f3538a",
+      "Size": 15499
     },
     {
       "Path": "style.css",
@@ -94,8 +99,8 @@
     },
     {
       "Path": "update-client.js",
-      "Sha256": "80bd763c19d5631f7b2eb458da0f7e79af75f3312b88d766487d5323f21d978b",
-      "Size": 33419
+      "Sha256": "7d74f200a29691b2a433372509be14d73b1a904a4974aebc51120698782988bc",
+      "Size": 33503
     }
   ]
 }
