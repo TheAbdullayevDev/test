@@ -1,0 +1,101 @@
+{
+  "Version": "2026.1128.1352",
+  "GeneratedAt": "2026-11-28T10:52:49.0193047Z",
+  "Files": [
+    {
+      "Path": "allquest-kiril.js",
+      "Sha256": "f32f2be1322202ee065ae4ff1554cdb3a27eb617722b30a0b4d7e13cfd7245d5",
+      "Size": 662667
+    },
+    {
+      "Path": "allquest.js",
+      "Sha256": "d6790690747b27710355a52a0c1e7445ecdfb7fd3c895b48dac4c1112aa25526",
+      "Size": 473534
+    },
+    {
+      "Path": "app.js",
+      "Sha256": "543895021fc4c5e4b1716dd2f8922391aecdeaefe346e98df705faebffc4d23d",
+      "Size": 70806
+    },
+    {
+      "Path": "auto-update.js",
+      "Sha256": "70bfe3d4ebd8c48adc8ff2e795d70a35327aae35bef970d85da77d0e391cedd9",
+      "Size": 9875
+    },
+    {
+      "Path": "bosh-yangilash.js",
+      "Sha256": "d205a67af33b468e8727942b4db7b6fac04957b2f426c7bdb373b1b00459f191",
+      "Size": 5112
+    },
+    {
+      "Path": "bundled-data-kiril.js",
+      "Sha256": "d73091a828fd754bf65e44e9b9ec1ad2a1c4ce1b8f791b92d0280cbe2276afde",
+      "Size": 1403062
+    },
+    {
+      "Path": "bundled-data.js",
+      "Sha256": "b918d99f95f909cb1122509eaffed223a8ab2ed9a8b0be91139f5fd2baf4c3c3",
+      "Size": 1009802
+    },
+    {
+      "Path": "content-update.js",
+      "Sha256": "70e8597077156dfabef78a9772d5e997908d08d07227e719ab45258429c81439",
+      "Size": 131
+    },
+    {
+      "Path": "dev-mode.css",
+      "Sha256": "0ddd04935bcae16d68675a31cea1c378f7106aeba14e05d2b2bb6bb71050ab95",
+      "Size": 18594
+    },
+    {
+      "Path": "dev-mode.js",
+      "Sha256": "1cfcce164dddeee5ffc3bcfd0250ccedefcaa7966f27c2fd4b5a55d4ceaf4429",
+      "Size": 112495
+    },
+    {
+      "Path": "elonlar.js",
+      "Sha256": "0c8d0e1b0f8fca49268de740189e01ba8f041e3d96bb5f9e57a2b55610f1eea1",
+      "Size": 14260
+    },
+    {
+      "Path": "icon.ico",
+      "Sha256": "ed0db547bafc5aa3a4038b078d5b9b3468ced71e8f0e2e80f447e60e439a8c02",
+      "Size": 4286
+    },
+    {
+      "Path": "index-kiril.html",
+      "Sha256": "13ffe18721218a910fae3fff60960fa7f885b849175013250f1009fdfb1ba4fb",
+      "Size": 389
+    },
+    {
+      "Path": "index.html",
+      "Sha256": "faa7442b6cf058ff3dc874b43bd8feec4266c6e74365dbbb0b17474cacedbad9",
+      "Size": 15437
+    },
+    {
+      "Path": "style.css",
+      "Sha256": "764158d756efd13b39fffecc7e48df606c25c1a9b5a20fcc8b4c581580eee2a7",
+      "Size": 107968
+    },
+    {
+      "Path": "til.js",
+      "Sha256": "a583b411bc1dd0f86e8b57b0584643963d34d0f754ffe8de40e62bf90d779ece",
+      "Size": 13786
+    },
+    {
+      "Path": "topics.js",
+      "Sha256": "e3bc5ecbe3f869db180e3b0759cccb2bc0f0161a13243cb34b399e3499bc246e",
+      "Size": 13284
+    },
+    {
+      "Path": "translit.js",
+      "Sha256": "1511f5446f22272cdb0019f98681e4c13896d5d7cb839862bfb6bd1e2dac5125",
+      "Size": 11934
+    },
+    {
+      "Path": "update-client.js",
+      "Sha256": "80bd763c19d5631f7b2eb458da0f7e79af75f3312b88d766487d5323f21d978b",
+      "Size": 33419
+    }
+  ]
+}
